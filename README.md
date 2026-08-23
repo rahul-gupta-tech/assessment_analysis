@@ -4,7 +4,7 @@ An early-stage assessment data tool designed to reduce the amount of manual work
 
 > **Status:** Work in progress. The current version builds the assessment-data transformation pipeline in Power Query, with automated student dashboards and further analysis features under development.
 
-> **Data Disclaimer** All student and assessment data included in this repository is synthetic test data generated using ChatGPT. It does not contain real student information, real assessment results, or personally identifiable data. The sample data is included solely to demonstrate and test the functionality of the assessment analysis workflow.
+> **Data Disclaimer:** All student and assessment data included in this repository is synthetic test data generated using ChatGPT. It does not contain real student information, real assessment results, or personally identifiable data. The sample data is included solely to demonstrate and test the functionality of the assessment analysis workflow.
 
 The long-term aim is simple: **teachers should be able to enter assessment data once and automatically generate clear, up-to-date dashboards showing how individual students are performing across topics and assessments.**
 
